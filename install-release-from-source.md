@@ -1,4 +1,3 @@
-## code installation for version release
 for any problem open an issue on the git, or send a message to FB page https://www.facebook.com/jetsetastro
 
 ### get source code:
