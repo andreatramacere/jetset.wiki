@@ -1,0 +1,18 @@
+for any problem open an issue on the git, or send a message to FB page https://www.facebook.com/jetsetastro
+
+### get binary code:
+- move to temporary a directory (different from the one where you have the notebooks or the scripts)
+- download  the release version you want from  from https://github.com/andreatramacere/jetset/releases
+- choose the conda-binary file for your architecture (Mac OS or ubuntu for linux) 
+- uncompress
+- cd to the uncompressed directory 
+
+
+
+### install the code
+
+`conda install jetset-***.tar.bz2`
+
+`conda update jetset -c astropy -c conda-forge`
+
+
