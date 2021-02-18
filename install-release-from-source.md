@@ -21,7 +21,7 @@ for any problem open an issue on the git, or send a message to FB page https://w
   
    install swig following the instructions here: https://github.com/andreatramacere/jetset/blob/master/swig.md
 
-  `pip install -r requirements.txt `
+   `pip install -r requirements.txt `
 
 
 ### install jetset
