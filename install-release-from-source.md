@@ -3,7 +3,7 @@ for any problem open an issue on the git, or send a message to FB page https://w
 ### get source code:
 - move to temporary a directory (different from the one where you have the notebooks or the scripts)
 - download  the release version you want from  from https://github.com/andreatramacere/jetset/releases
-- uncompress then file
+- uncompress the file
 - `cd jetset-xxx`
 
 
