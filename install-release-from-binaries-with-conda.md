@@ -11,7 +11,7 @@ for any problem open an issue on the git, or send a message to FB page https://w
 
 ### install the code
 
-`conda install jetset-***.tar.bz2`
+`conda install  --offline jetset-***.tar.bz2`
 
 `conda update jetset -c astropy -c conda-forge`
 
