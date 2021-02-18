@@ -9,7 +9,7 @@ for any problem open an issue on the git, or send a message to FB page https://w
 
 ### install with conda
 
-- cd to the uncompressed directory 
+   cd to the uncompressed directory 
   
   `conda install  --offline jetset-*.tar.bz2`
 
@@ -18,7 +18,7 @@ for any problem open an issue on the git, or send a message to FB page https://w
 
 ### install with pip
 
- `pip install  jetset-*.whl`
+  `pip install  jetset-*.whl`
 
-`conda update  -c conda-forge jetset`
+  `conda update  -c conda-forge jetset`
 
