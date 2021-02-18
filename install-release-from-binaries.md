@@ -20,5 +20,4 @@ for any problem open an issue on the git, or send a message to FB page https://w
 
   `pip install  jetset-*.whl`
 
-  `conda update  -c conda-forge jetset`
 
