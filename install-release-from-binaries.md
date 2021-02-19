@@ -11,7 +11,7 @@ for any problem open an issue on the git, or send a message to FB page https://w
 
    cd to the uncompressed directory 
   
-  `conda install  --offline jetset-*.tar.bz2`
+  `conda install  --use-local jetset-*.tar.bz2`
 
   `conda update  -c conda-forge -c satrapy jetset`
 
