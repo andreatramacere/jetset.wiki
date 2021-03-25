@@ -13,7 +13,7 @@ for any problem open an issue on the git, or send a message to FB page https://w
   
   `conda install  --use-local jetset-*.tar.bz2`
 
-  `conda update  -c conda-forge -c satrapy jetset`
+  `conda update  -c conda-forge -c astropy jetset`
 
 
 ### install with pip
