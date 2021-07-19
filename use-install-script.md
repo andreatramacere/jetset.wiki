@@ -5,8 +5,8 @@
    and activate the environment: `conda activate jetset`
 
 3) be sure that the following packages are installed: requests pywget 
-   - for conda: conda install requests pywget
-   - for pip: pin install requests pywget
+   - for conda: `conda install requests pywget`
+   - for pip: `pip install requests pywget`
   
 4) run the script, e.g for release 1.2.0rc8
    `python insatller.py  1.2.0rc8`
