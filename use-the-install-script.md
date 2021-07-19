@@ -1,1 +1,1 @@
-follow the instructions in this repository: https://github.com/andreatramacere/jetset_installer
+follow the instructions in this repository: https://github.com/andreatramacere/jetset-installer
