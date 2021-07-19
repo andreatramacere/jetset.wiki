@@ -1,4 +1,4 @@
-1) download this script
+1) download this script: https://github.com/andreatramacere/jetset_installer/blob/master/jetset-installer.py
 
 2) (suggested)if you are using conda create a new environment eg:  `conda create -n jetset python=3.8`
    
@@ -18,6 +18,6 @@
    - for pip: `pip install pywget`
   
 5) run the script, e.g for release 1.2.0rc8 run: 
-   `python insatller.py  1.2.0rc8`
+   `python jetset-installer.py 1.2.0rc8`
 
 Now jetset with all the dependencies is installed!
