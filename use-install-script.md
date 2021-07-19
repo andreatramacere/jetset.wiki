@@ -8,6 +8,6 @@
    - for conda: `conda install requests pywget`
    - for pip: `pip install requests pywget`
   
-4) run the script, e.g for release 1.2.0rc8
-   `python insatller.py  1.2.0rc8`
+4) run the script: 
+   e.g for release 1.2.0rc8. run: `python insatller.py  1.2.0rc8`
 
