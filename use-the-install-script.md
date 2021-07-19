@@ -1,6 +1,6 @@
 1) download this script
 
-2) (suggested)if you are using conda creante a new environment eg:  `conda create -n jetset python=3.8`
+2) (suggested)if you are using conda create a new environment eg:  `conda create -n jetset python=3.8`
    
    and activate the environment: `conda activate jetset`
 
