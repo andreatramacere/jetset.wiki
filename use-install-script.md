@@ -1,6 +1,7 @@
 1) download this script
 
 2) if you are using conda creante a new environment eg:  `conda create -n jetset python=3.8`
+   
    and activate the environment: `conda activate jetset`
 
 3) be sure that the following packages are installed: requests pywget 
