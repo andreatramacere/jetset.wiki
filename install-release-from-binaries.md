@@ -3,7 +3,7 @@ for any problem open an issue on the git, or send a message to FB page https://w
 ### get the binary package:
 - move to temporary a directory (different from the one where you have the notebooks or the scripts)
 - download  the release version you want from  from https://github.com/andreatramacere/jetset/releases
-- choose the conda-binary file for your architecture (Mac OS or ubuntu for linux)  and the python version<=of the on your environment
+- choose the conda-binary file for your architecture (Mac OS or ubuntu for linux)  and the python version=of the on your environment
 - download the file in your current directory
 - uncompress
 
