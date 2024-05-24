@@ -30,4 +30,4 @@ for any problem open an issue on the git, or send a message to FB page https://w
   
   
   
-  `pip install --verobse .`
+  `pip install --verbose .`
