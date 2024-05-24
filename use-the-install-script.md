@@ -1,1 +1,0 @@
-follow the instructions in this repository: https://github.com/andreatramacere/jetset-installer
