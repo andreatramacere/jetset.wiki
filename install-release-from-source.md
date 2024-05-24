@@ -28,6 +28,6 @@ for any problem open an issue on the git, or send a message to FB page https://w
 
 ### install jetset
   
-  `python setup.py clean`
   
-  `python setup.py install`
+  
+  `pip install --verobse .`
