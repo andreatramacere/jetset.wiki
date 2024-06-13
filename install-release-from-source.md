@@ -1,6 +1,6 @@
 for any problem open an issue on the git, or send a message to FB page https://www.facebook.com/jetsetastro
 
-### get source code:
+### 1 get source code:
 - move to temporary a directory (different from the one where you have the notebooks or the scripts)
 - download  the release version you want from  from https://github.com/andreatramacere/jetset/releases
 - select the `Source code` product and download to your current directory
@@ -9,7 +9,7 @@ for any problem open an issue on the git, or send a message to FB page https://w
 
 
 
-### install requirements
+### 2 install requirements
 
 - if you use conda:
   
@@ -24,7 +24,7 @@ for any problem open an issue on the git, or send a message to FB page https://w
   `pip install -r requirements.txt `
 
 
-### install jetset
+### 3 install jetset
   
   
   
