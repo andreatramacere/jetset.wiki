@@ -9,8 +9,10 @@ for any problem open an issue on the git, or send a message to FB page https://w
 
 ### 2 install the package
 
+cd to the uncompressed directory 
+
 ##### with conda
-   cd to the uncompressed directory 
+   
   
   `conda install  --use-local jetset-*.tar.bz2`
 
